@@ -1,7 +1,4 @@
 #include<ArduinoJson.h>
-
-
-
 bool ban = false;
 void setup() {
   Serial.begin(115200);
